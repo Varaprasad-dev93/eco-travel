@@ -1,0 +1,29 @@
+# Logs
+project/logs
+project/*.log
+project/npm-debug.log*
+project/yarn-debug.log*
+project/yarn-error.log*
+project/pnpm-debug.log*
+project/lerna-debug.log*
+
+# Build output and dependencies
+project/node_modules
+ecotravel-backend/node_modules
+project/dist
+project/dist-ssr
+project/*.local
+
+# Editor directories and files
+project/.vscode/*
+!project/.vscode/extensions.json
+project/.idea
+project/.DS_Store
+project/*.suo
+project/*.ntvs*
+project/*.njsproj
+project/*.sln
+project/*.sw?
+
+# Environment variables
+project/.env
